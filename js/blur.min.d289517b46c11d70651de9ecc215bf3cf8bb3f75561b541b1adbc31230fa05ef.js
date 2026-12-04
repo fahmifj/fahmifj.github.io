@@ -1,0 +1,1 @@
+(function(){"use strict";const e=document.getElementById("mask");if(!e)return;function t(){document.body.classList.add("blur"),e.classList.add("is-active")}function n(){document.body.classList.remove("blur"),e.classList.remove("is-active")}document.addEventListener("blur:enable",t),document.addEventListener("blur:reset",n)})()
